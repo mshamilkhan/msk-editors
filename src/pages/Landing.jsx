@@ -28,7 +28,7 @@ export default function Landing() {
         <title>MSK Editors | Marketing & Business Development Agency In Bermuda and Texas </title>
         <meta
           name="description"
-          content="MSK Editors helps businesses become brands with social media design, video editing, website development, SEO, paid ads and AI automation."
+          content="MSK Editors helps businesses become brands with social media design, video editing, website development, SEO, paid ads and AI automation"
         />
         <link rel="canonical" href="https://mskeditors.com/" />
       </Helmet>
