@@ -1,0 +1,44 @@
+# Builds the site and uploads it to Hostinger every time you push to the main branch.
+# Needs 3 repository secrets: FTP_SERVER, FTP_USERNAME, FTP_PASSWORD
+# (GitHub repo → Settings → Secrets and variables → Actions → New repository secret).
+name: Deploy to Hostinger
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # adds a "Run workflow" button in the Actions tab
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install packages
+        run: npm ci
+
+      - name: Build the site
+        run: npm run build
+
+      - name: Upload to Hostinger
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          local-dir: ./dist/
+          # "./" = the FTP account's own folder. Create the FTP account with its
+          # directory set to public_html (see README), or change this to "public_html/".
+          server-dir: ./
+          # Never touch the blog, which lives only on Hostinger.
+          exclude: |
+            **/.git*
+            **/.git*/**
+            blogs/**
