@@ -11,9 +11,17 @@ export default function BrandsMarquee() {
       </h2>
       <div className={styles.viewport}>
         <div className={styles.track}>
-          {loop.map((src, i) => (
+          {loop.map((logo, i) => (
             <div key={i} className={styles.logo} aria-hidden={i >= brandLogos.length}>
-              <img className={styles.image} src={src} alt={i < brandLogos.length ? "Client logo" : ""} loading="lazy" />
+              <img
+                className={styles.image}
+                src={logo.src}
+                width={logo.width}
+                height={logo.height}
+                alt={i < brandLogos.length ? "Client logo" : ""}
+                loading="lazy"
+                decoding="async"
+              />
             </div>
           ))}
         </div>

@@ -9,6 +9,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fontsource/bebas-neue": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/poppins": "^5.3.0",
     "@splinetool/react-spline": "^4.1.0",
     "@splinetool/runtime": "1.10.99",
     "gsap": "3.13.0",

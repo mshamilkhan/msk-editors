@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import styles from "./Navbar.module.css";
 
 const BOOK_AUDIT_URL =
@@ -74,7 +74,6 @@ const serviceLinks = [
 ];
 
 export default function Navbar() {
-  const navigate = useNavigate();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isServicesOpen, setIsServicesOpen] = useState(false);
 
@@ -93,18 +92,15 @@ export default function Navbar() {
     <div
       className={`${styles.navLinks} ${mobile ? styles.navLinksMobile : styles.navLinksDesktop}`}
     >
-      <a className={styles.navLinkItem} onClick={() => navigate("/")}>
+      <Link className={styles.navLinkItem} to="/">
         Home
-      </a>
-      <a className={styles.navLinkItem} onClick={() => navigate("/pricing")}>
+      </Link>
+      <Link className={styles.navLinkItem} to="/pricing">
         Pricing
-      </a>
-      <a
-        className={styles.navLinkItem}
-        onClick={() => navigate("/white-label-marketing")}
-      >
+      </Link>
+      <Link className={styles.navLinkItem} to="/white-label-marketing">
         White Label Marketing
-      </a>
+      </Link>
       <div className={styles.servicesContainer}>
         <button
           onClick={mobile ? toggleServices : undefined}
@@ -121,13 +117,9 @@ export default function Navbar() {
           className={`${styles.servicesDropdown} ${isServicesOpen && mobile ? styles.servicesDropdownMobileActive : ""}`}
         >
           {serviceLinks.map((link) => (
-            <a
-              key={link.to}
-              onClick={() => navigate(link.to)}
-              className={styles.dropdownLink}
-            >
+            <Link key={link.to} to={link.to} className={styles.dropdownLink}>
               {link.label}
-            </a>
+            </Link>
           ))}
           <a
             href={BOOK_AUDIT_URL}
@@ -137,9 +129,9 @@ export default function Navbar() {
           >
             Book Free Business and Profile Audits
           </a>
-          <a onClick={() => navigate("/booknow")} className={styles.dropdownLink}>
+          <Link to="/booknow" className={styles.dropdownLink}>
             Book 1:1 Consultation
-          </a>
+          </Link>
         </div>
       </div>
       <a className={styles.navLinkItem} href={BLOGS_URL}>
@@ -152,24 +144,23 @@ export default function Navbar() {
     <nav className={styles.navbar}>
       <div className={styles.container}>
         <div className={styles.logoContainer}>
-          <a className={styles.logo} onClick={() => navigate("/")}>
+          <Link className={styles.logo} to="/">
             <img
-              src="./logo.png"
+              src="/img/logo.webp"
               alt="MSK Editors Logo"
               className={styles.logoImg}
+              width="192"
+              height="64"
+              fetchPriority="high"
             />
-          </a>
+          </Link>
         </div>
 
         <div className={styles.desktopNav}>
           <NavLinks />
-          <a
-            href="#"
-            className={styles.bookNowButton}
-            onClick={() => navigate("/booknow")}
-          >
+          <Link to="/booknow" className={styles.bookNowButton}>
             Book Now
-          </a>
+          </Link>
         </div>
 
         <div className={styles.mobileMenuButtonContainer}>
@@ -178,6 +169,7 @@ export default function Navbar() {
             className={styles.mobileMenuButton}
             aria-controls="mobile-menu"
             aria-expanded={isMobileMenuOpen}
+            aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
           >
             <HamburgerIcon open={isMobileMenuOpen} />
           </button>
@@ -189,13 +181,9 @@ export default function Navbar() {
       >
         <div className={styles.mobileMenuContent}>
           <NavLinks mobile />
-          <a
-            href="#"
-            className={`${styles.bookNowButton} ${styles.bookNowMobile}`}
-            onClick={() => navigate("/booknow")}
-          >
+          <Link to="/booknow" className={`${styles.bookNowButton} ${styles.bookNowMobile}`}>
             Book Now
-          </a>
+          </Link>
         </div>
       </div>
     </nav>

@@ -1,5 +1,6 @@
 import { Check } from "lucide-react";
 import SectionHeading from "./SectionHeading";
+import LazyVideo from "./LazyVideo";
 import { infrastructure } from "../../data/landing";
 import shared from "./shared.module.css";
 import styles from "./Infrastructure.module.css";
@@ -23,16 +24,11 @@ export default function Infrastructure() {
             <span />
             <p>mskeditors.com</p>
           </div>
-          <video
+          <LazyVideo
             className={styles.showcaseImage}
             src={infrastructure.video}
             poster={infrastructure.poster}
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="metadata"
-            aria-label="Showcase video"
+            label="Showcase video"
           />
         </div>
 

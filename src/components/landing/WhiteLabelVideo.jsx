@@ -1,5 +1,6 @@
 import SectionHeading from "./SectionHeading";
 import PillButton from "./PillButton";
+import LazyVideo from "./LazyVideo";
 import { whiteLabel } from "../../data/landing";
 import shared from "./shared.module.css";
 import styles from "./WhiteLabelVideo.module.css";
@@ -10,17 +11,12 @@ export default function WhiteLabelVideo() {
     <section className={shared.section}>
       <SectionHeading eyebrow={whiteLabel.eyebrow} title={whiteLabel.title} subtitle={whiteLabel.text} />
       <div className={styles.frame} data-reveal>
-        <video
+        <LazyVideo
           className={styles.video}
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="none"
+          src={whiteLabel.video}
           poster={whiteLabel.poster}
-        >
-          <source src={whiteLabel.video} type="video/mp4" />
-        </video>
+          label="White label marketing video"
+        />
       </div>
       <div className={styles.action} data-reveal>
         <PillButton to="/white-label-marketing">Explore White Label</PillButton>

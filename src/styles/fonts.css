@@ -1,0 +1,17 @@
+/*
+ * Fonts are hosted on mskeditors.com itself (from the @fontsource packages) instead of
+ * Google Fonts: no extra connections to other servers, and the browser can start
+ * downloading them immediately (see the preload plugin in vite.config.js).
+ * Only the "latin" files are downloaded by English pages; other alphabets load only if needed.
+ */
+@import "@fontsource/poppins/400.css";
+@import "@fontsource/poppins/500.css";
+@import "@fontsource/poppins/600.css";
+@import "@fontsource/poppins/700.css";
+@import "@fontsource/bebas-neue/400.css";
+@import "@fontsource/inter/300.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+@import "@fontsource/inter/800.css";

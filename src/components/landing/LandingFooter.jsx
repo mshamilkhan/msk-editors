@@ -8,7 +8,7 @@ export default function LandingFooter() {
     <footer className={styles.footer}>
       <div className={styles.inner}>
         <div className={styles.brand}>
-          <img className={styles.logo} src="/logo.png" alt="MSK Editors" />
+          <img className={styles.logo} src="/img/logo.webp" width="576" height="192" alt="MSK Editors" loading="lazy" />
           <p className={styles.tagline}>
             Make your business a Brand. Marketing, design, websites and automation for businesses that want to grow.
           </p>
@@ -29,7 +29,7 @@ export default function LandingFooter() {
         </div>
 
         <div className={styles.column}>
-          <h4>Company</h4>
+          <h3>Company</h3>
           <Link to="/pricing">Pricing</Link>
           <Link to="/booknow">Book Now</Link>
           <Link to="/white-label-marketing">White Label Marketing</Link>
@@ -38,7 +38,7 @@ export default function LandingFooter() {
         </div>
 
         <div className={styles.column}>
-          <h4>Services</h4>
+          <h3>Services</h3>
           <Link to="/websitedevelopment">Website Development</Link>
           <Link to="/socialmediadesign">Social Media Design</Link>
           <Link to="/videoedit">Video & Reels</Link>

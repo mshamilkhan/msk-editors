@@ -50,7 +50,7 @@ export const clientCards = [
     category: "SaaS · Video Repurposing",
     monogram: "OC",
     logo: "/clients/logos/opusclip.png",
-    image: "/clients/opusclip.png",
+    image: "/clients/opusclip.webp",
     metric: "14,000+",
     result: "active paid subscribers",
   },
@@ -67,7 +67,7 @@ export const clientCards = [
     category: "SaaS · AI Avatars",
     monogram: "HG",
     logo: "/clients/logos/heygen.png",
-    image: "/clients/heygen.png",
+    image: "/clients/heygen.webp",
     metric: "32,000+",
     result: "active Pro accounts",
   },
@@ -84,7 +84,7 @@ export const clientCards = [
     category: "SaaS · Lead Research",
     monogram: "C",
     logo: "/clients/logos/clay.png",
-    image: "/clients/clay.png",
+    image: "/clients/clay.webp",
     metric: "800+",
     result: "enterprise clients with 70%+ email open rates",
   },
@@ -93,7 +93,7 @@ export const clientCards = [
     category: "SaaS · Legal AI",
     monogram: "H",
     logo: "/clients/logos/harvey.png",
-    image: "/clients/harvey.png",
+    image: "/clients/harvey.webp",
     metric: "Top Law Firms",
     result: "won with white-glove 30-day legal pilots",
   },
@@ -107,8 +107,26 @@ export const clientCards = [
   },
 ];
 
-// Client logos served from /public (l1.png … l16.png)
-export const brandLogos = Array.from({ length: 16 }, (_, i) => `/l${i + 1}.png`);
+// Client logos served from /public/img (resized WebP copies of l1.png … l16.png).
+// width/height are the real file sizes so the browser can reserve space before they load.
+export const brandLogos = [
+  { src: "/img/l1.webp", width: 343, height: 176 },
+  { src: "/img/l2.webp", width: 176, height: 176 },
+  { src: "/img/l3.webp", width: 183, height: 176 },
+  { src: "/img/l4.webp", width: 314, height: 176 },
+  { src: "/img/l5.webp", width: 353, height: 176 },
+  { src: "/img/l6.webp", width: 239, height: 176 },
+  { src: "/img/l7.webp", width: 420, height: 176 },
+  { src: "/img/l8.webp", width: 210, height: 176 },
+  { src: "/img/l9.webp", width: 136, height: 176 },
+  { src: "/img/l10.webp", width: 136, height: 176 },
+  { src: "/img/l11.webp", width: 173, height: 176 },
+  { src: "/img/l12.webp", width: 136, height: 176 },
+  { src: "/img/l13.webp", width: 176, height: 176 },
+  { src: "/img/l14.webp", width: 297, height: 176 },
+  { src: "/img/l15.webp", width: 313, height: 176 },
+  { src: "/img/l16.webp", width: 176, height: 176 },
+];
 
 // Numbers are based on what the site itself shows; update them with your own figures any time.
 export const stats = [
@@ -126,7 +144,7 @@ export const infrastructure = {
   video:
     "https://res.cloudinary.com/doxjoisef/video/upload/f_mp4,q_auto,vc_h264,w_1600/v1796479634/619c469f911ac333e104d701_674719b8912200ac1b9f992b_GENFLOW_-_WEB_BANNER_-_1920X900_1_-transcode_j4geis.mp4",
   poster:
-    "https://res.cloudinary.com/doxjoisef/video/upload/f_jpg,q_auto,w_1600,so_2/v1796479634/619c469f911ac333e104d701_674719b8912200ac1b9f992b_GENFLOW_-_WEB_BANNER_-_1920X900_1_-transcode_j4geis.jpg",
+    "https://res.cloudinary.com/doxjoisef/video/upload/f_auto,q_auto,w_1200,so_2/v1796479634/619c469f911ac333e104d701_674719b8912200ac1b9f992b_GENFLOW_-_WEB_BANNER_-_1920X900_1_-transcode_j4geis.jpg",
   checklistTitle: "One team to help you build, manage and scale your brand",
   checklist: [
     "Social media designs that stop the scroll",

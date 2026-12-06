@@ -1,0 +1,13 @@
+/* Fade-up for elements marked data-reveal (driven by useReveal.js). */
+[data-reveal="hidden"] {
+  opacity: 0;
+  transform: translateY(40px);
+}
+[data-reveal="shown"] {
+  opacity: 1;
+  transform: none;
+  /* same feel as GSAP's power3.out */
+  transition:
+    opacity 0.9s cubic-bezier(0.215, 0.61, 0.355, 1),
+    transform 0.9s cubic-bezier(0.215, 0.61, 0.355, 1);
+}

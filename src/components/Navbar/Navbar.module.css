@@ -1,4 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
 :root {
   --red-700: #005d8f;
   --red-600: #0085cd;
@@ -36,6 +35,7 @@
   align-items: center;
   gap: 0.5rem;
   text-decoration: none;
+  color: inherit;
 }
 .logoImg {
   height: 4rem;
