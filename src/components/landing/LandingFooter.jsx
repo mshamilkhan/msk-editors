@@ -39,6 +39,7 @@ export default function LandingFooter() {
 
         <div className={styles.column}>
           <h3>Services</h3>
+          <Link to="/startups">Marketing for Startups</Link>
           <Link to="/websitedevelopment">Website Development</Link>
           <Link to="/socialmediadesign">Social Media Design</Link>
           <Link to="/videoedit">Video & Reels</Link>

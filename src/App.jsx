@@ -7,6 +7,7 @@ import Landing from "./pages/Landing";
 // Every other page is downloaded only when someone opens it,
 // so visitors to the home page don't download code for 23 pages they haven't visited.
 const BookNow = lazy(() => import("./pages/BookNow"));
+const Startups = lazy(() => import("./pages/Startups"));
 const PricingPage = lazy(() => import("./pages/PricingPage"));
 const SocialMediaDesign = lazy(() => import("./pages/SocialMediaDesign"));
 const VideoEdit = lazy(() => import("./pages/VideoEdit"));
@@ -39,6 +40,7 @@ function App() {
           <Route path="/" element={<Landing />} />
           <Route path="/booknow" element={<BookNow />} />
           <Route path="/pricing" element={<PricingPage />} />
+          <Route path="/startups" element={<Startups />} />
 
           {/* Services */}
           <Route path="/socialmediadesign" element={<SocialMediaDesign />} />

@@ -1,0 +1,65 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 1.25rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin: 0;
+  padding: 1.8rem;
+}
+
+.mark {
+  width: 2rem;
+  height: 2rem;
+  color: #00a7e7;
+}
+
+.quote {
+  flex: 1;
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.person {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+/* explicit size: a site-wide img rule would otherwise make it 5rem */
+.photo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  flex-shrink: 0;
+  border-radius: 50%;
+  object-fit: cover;
+  background: linear-gradient(135deg, #00a7e7, #005f86);
+  font-family: Poppins, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #fff;
+}
+.name {
+  display: block;
+  font-family: Poppins, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #fff;
+}
+.role {
+  display: block;
+  font-family: Poppins, sans-serif;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.55);
+}

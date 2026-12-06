@@ -61,6 +61,7 @@ const ChevronIcon = () => (
 );
 
 const serviceLinks = [
+  { label: "Marketing for Startups", to: "/startups" },
   { label: "Website Development", to: "/websitedevelopment" },
   { label: "Social Media Designs", to: "/socialmediadesign" },
   { label: "Video and Reel Editing", to: "/videoedit" },

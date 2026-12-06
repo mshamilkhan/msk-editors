@@ -1,0 +1,118 @@
+.wrap {
+  position: relative;
+  overflow: hidden;
+  padding: 7rem 1.5rem;
+}
+
+.glow {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 50rem 26rem at 50% 50%, rgba(0, 167, 231, 0.3), transparent 70%),
+    linear-gradient(180deg, transparent, rgba(0, 167, 231, 0.06));
+  pointer-events: none;
+}
+
+.inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  max-width: 54rem;
+  margin: 0 auto;
+  padding: 4rem 2.5rem;
+  border: 1px solid rgba(0, 167, 231, 0.4);
+  border-radius: 32px;
+  background: linear-gradient(160deg, rgba(1, 52, 71, 0.85), rgba(1, 25, 33, 0.9));
+  box-shadow: 0 40px 120px -50px rgba(0, 167, 231, 0.8);
+  text-align: center;
+}
+
+.title {
+  margin: 0;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  line-height: 0.95;
+  color: #fff;
+}
+.title span {
+  display: block;
+  font-family: "Bebas Neue", sans-serif;
+  color: #00a7e7;
+}
+
+.text {
+  margin: 0;
+  max-width: 40rem;
+  font-family: Poppins, sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.points {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  gap: 0.7rem 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.points li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: Poppins, sans-serif;
+  font-size: 0.92rem;
+  text-align: left;
+  color: #fff;
+}
+.points svg {
+  width: 1.15rem;
+  height: 1.15rem;
+  padding: 0.15rem;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #00a7e7;
+  color: #fff;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: Poppins, sans-serif;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.whatsapp:hover {
+  color: #25d366;
+}
+.whatsapp svg {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+@media (max-width: 640px) {
+  .wrap {
+    padding: 4.5rem 1.25rem;
+  }
+  .inner {
+    padding: 3rem 1.25rem;
+  }
+  .points {
+    grid-template-columns: 1fr;
+  }
+}
