@@ -14,42 +14,54 @@ import StartupTestimonials from "../components/startups/StartupTestimonials";
 import StartupFaq from "../components/startups/StartupFaq";
 import StartupFinalCta from "../components/startups/StartupFinalCta";
 import StickyCta from "../components/startups/StickyCta";
-import { faqs } from "../data/startups";
+import StartupLocal from "../components/startups/StartupLocal";
+import StartupCities from "../components/startups/StartupCities";
+import { faqs, STARTER_PRICE } from "../data/startups";
 import styles from "./Landing.module.css";
 
-// FAQ structured data, so Google can show these questions in search results.
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: faqs.map((item) => ({
-    "@type": "Question",
-    name: item.q,
-    acceptedAnswer: { "@type": "Answer", text: item.a },
-  })),
+const DEFAULT_SEO = {
+  title: `Affordable Marketing Agency for Startups | From $${STARTER_PRICE}/month | MSK Editors`,
+  description: `A complete growth marketing team for startups: strategy, content, SEO, paid ads and lead generation from $${STARTER_PRICE}/month. No onboarding fee, no yearly contract.`,
 };
 
-// Route: /startups  (landing page for startups)
-export default function Startups() {
+/**
+ * Routes: /startups (general page) and /startups/<city> (pass a `location`
+ * from src/data/startupLocations.js to get the city version).
+ */
+export default function Startups({ location }) {
   const pageRef = useRef(null);
   const heroRef = useRef(null);
   const ctaRef = useRef(null);
   useReveal(pageRef);
 
+  const seo = location ? location.seo : DEFAULT_SEO;
+  const url = `https://mskeditors.com/startups${location ? `/${location.slug}` : ""}`;
+  const faqItems = location ? [location.faq, ...faqs] : faqs;
+
+  // FAQ structured data, so Google can show these questions in search results.
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqItems.map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: { "@type": "Answer", text: item.a },
+    })),
+  };
+
   return (
     <div className={styles.page} ref={pageRef}>
       <Helmet>
-        <title>Affordable Marketing Agency for Startups | From $480/month | MSK Editors</title>
-        <meta
-          name="description"
-          content="A complete growth marketing team for startups: strategy, content, SEO, paid ads and lead generation from $480/month. No onboarding fee, no yearly contract."
-        />
-        <link rel="canonical" href="https://mskeditors.com/startups" />
+        <title>{seo.title}</title>
+        <meta name="description" content={seo.description} />
+        <link rel="canonical" href={url} />
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
       </Helmet>
       <Navbar />
       <main>
-        <StartupHero heroRef={heroRef} />
+        <StartupHero heroRef={heroRef} content={location?.hero} />
         <BrandsMarquee />
+        {location && <StartupLocal location={location} />}
         <StartupResults />
         <StartupCtaBand
           title="Want results like these?"
@@ -63,7 +75,8 @@ export default function Startups() {
           title="Start this month, not next quarter"
           text="We plan in week 1 and launch right after. No onboarding fee, no long contract."
         />
-        <StartupFaq />
+        {!location && <StartupCities />}
+        <StartupFaq items={faqItems} />
         <StartupFinalCta ctaRef={ctaRef} />
       </main>
       <LandingFooter />

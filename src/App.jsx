@@ -3,6 +3,8 @@ import { BrowserRouter, Route, Routes } from "react-router-dom";
 
 // The home page is part of the main file so it shows as fast as possible.
 import Landing from "./pages/Landing";
+import ScrollToTop from "./components/ScrollToTop";
+import { startupLocations } from "./data/startupLocations";
 
 // Every other page is downloaded only when someone opens it,
 // so visitors to the home page don't download code for 23 pages they haven't visited.
@@ -34,6 +36,7 @@ const VideoReelsAustin = lazy(() => import("./pages/VideoReelsAustin"));
 function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       {/* Plain dark screen for the split second while a page's code downloads */}
       <Suspense fallback={<div style={{ minHeight: "100vh", background: "#011921" }} />}>
         <Routes>
@@ -41,6 +44,10 @@ function App() {
           <Route path="/booknow" element={<BookNow />} />
           <Route path="/pricing" element={<PricingPage />} />
           <Route path="/startups" element={<Startups />} />
+          {/* One page per city in src/data/startupLocations.js, e.g. /startups/austin */}
+          {startupLocations.map((loc) => (
+            <Route key={loc.slug} path={`/startups/${loc.slug}`} element={<Startups key={loc.slug} location={loc} />} />
+          ))}
 
           {/* Services */}
           <Route path="/socialmediadesign" element={<SocialMediaDesign />} />

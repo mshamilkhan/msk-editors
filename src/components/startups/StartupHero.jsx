@@ -1,10 +1,14 @@
 import { Check } from "lucide-react";
 import PillButton from "../landing/PillButton";
-import { hero, AUDIT_URL } from "../../data/startups";
+import { hero as defaultHero, AUDIT_URL } from "../../data/startups";
 import styles from "./StartupHero.module.css";
 
-/** Headline, sub-headline, the two main buttons and the four promises. */
-export default function StartupHero({ heroRef }) {
+/**
+ * Headline, sub-headline, the two main buttons and the four promises.
+ * `content` (optional) replaces parts of the text, e.g. for a city page.
+ */
+export default function StartupHero({ heroRef, content }) {
+  const hero = { ...defaultHero, ...content };
   return (
     <section className={styles.hero} ref={heroRef}>
       <div className={styles.glow} aria-hidden="true" />

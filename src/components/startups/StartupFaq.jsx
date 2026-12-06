@@ -5,12 +5,12 @@ import shared from "../landing/shared.module.css";
 import styles from "./StartupFaq.module.css";
 
 /** Common founder questions, as open/close items (native <details>, no JavaScript). */
-export default function StartupFaq() {
+export default function StartupFaq({ items = faqs }) {
   return (
     <section className={shared.section}>
       <SectionHeading eyebrow="FAQ" title="Questions founders ask us" />
       <div className={styles.list}>
-        {faqs.map((item) => (
+        {items.map((item) => (
           <details key={item.q} className={styles.item} data-reveal>
             <summary className={styles.question}>
               <span>{item.q}</span>
