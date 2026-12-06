@@ -11,7 +11,7 @@ export const AUDIT_URL =
 export const hero = {
   eyebrow: "Marketing & Business Development Agency",
   titleStart: "We scale revenue for",
-  titleHighlight: "Service & SaaS businesses",
+  titleHighlight: "Service & SaaS business",
   text: "We drive paid subscribers for SaaS companies and booked appointments for local service businesses through digital marketing ecosystems built for always-on revenue.",
 };
 
