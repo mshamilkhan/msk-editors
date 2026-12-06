@@ -1,5 +1,6 @@
 import { useLayoutEffect } from "react";
 import "./reveal.css";
+import { onFirstPrerenderedPage } from "../../boot";
 
 /**
  * Fades up every element marked `data-reveal` inside `scopeRef` as it scrolls into view.
@@ -29,7 +30,13 @@ export default function useReveal(scopeRef) {
       // start when the element's top passes 88% of the screen height
       { rootMargin: "0px 0px -12% 0px" },
     );
+    const firstPage = onFirstPrerenderedPage();
     els.forEach((el) => {
+      // On a ready-made page the visitor can already see this element: leave it shown.
+      if (firstPage && el.getBoundingClientRect().top < window.innerHeight * 0.88) {
+        el.setAttribute("data-reveal", "shown");
+        return;
+      }
       el.setAttribute("data-reveal", "hidden");
       observer.observe(el);
     });

@@ -7,7 +7,7 @@ import styles from "./StartupResults.module.css";
 function Logo({ client }) {
   return client.logo ? (
     <span className={styles.logo}>
-      <img className={styles.logoImage} src={client.logo} alt="" width="40" height="40" loading="lazy" />
+      <img className={styles.logoImage} src={client.logo} alt={`${client.name} logo`} width="40" height="40" loading="lazy" />
     </span>
   ) : (
     <span className={`${styles.logo} ${styles.monogram}`} aria-hidden="true">

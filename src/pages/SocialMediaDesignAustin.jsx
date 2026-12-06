@@ -12,34 +12,17 @@ export default function SocialMediaDesignAustin() {
   return (
     <>
       <Helmet>
-        <title>
-          Social Media Design Services in Austin, Texas | MSK Editors
-        </title>
-        <meta
-          name="description"
-          content="MSK Editors provides professional social media design services in Austin, Texas. Boost engagement, visibility, and conversions with premium, attention-grabbing visuals for your brand."
-        />
+        <title>Social Media Design Services in Austin, Texas | MSK Editors</title>
+        <meta name="description" content="Social media design services in Austin, Texas. MSK Editors creates scroll-stopping posts and ad visuals that boost engagement and conversions." />
+        <link rel="canonical" href="https://mskeditors.com/social-media-design-austin" />
+        <meta property="og:title" content="Social Media Design Services in Austin, Texas | MSK Editors" />
+        <meta property="og:description" content="Social media design services in Austin, Texas. MSK Editors creates scroll-stopping posts and ad visuals that boost engagement and conversions." />
+        <meta property="og:url" content="https://mskeditors.com/social-media-design-austin" />
         <meta
           name="keywords"
           content="social media design Austin, graphic design Austin, social media creatives Texas, social media graphics Austin, social media marketing Austin"
         />
-        <link
-          rel="canonical"
-          href="https://www.mskeditors.com/social-media-design-austin"
-        />
-        <meta
-          property="og:title"
-          content="Social Media Design Services in Austin, Texas | MSK Editors"
-        />
-        <meta
-          property="og:description"
-          content="MSK Editors creates professional social media designs in Austin, Texas that drive engagement, attract followers, and boost conversions."
-        />
         <meta property="og:type" content="website" />
-        <meta
-          property="og:url"
-          content="https://www.mskeditors.com/social-media-design-austin"
-        />
         <meta
           property="og:image"
           content="https://res.cloudinary.com/doxjoisef/image/upload/f_webp,q_auto,w_800/ps2_e6w5qy.png"
@@ -85,7 +68,7 @@ export default function SocialMediaDesignAustin() {
         By crafting posts that resonate with local followers and maintaining a strong brand identity, your social media accounts generate higher engagement, better lead conversions, and measurable business results.`}
         image=""
       />
-      <Faq headingAs="h1" />
+      <Faq />
       <BookNowForm />
       <Footer />
     </>

@@ -12,32 +12,17 @@ export default function Seo() {
   return (
     <>
       <Helmet>
-        <title>SEO Services in Austin, Texas | MSK Editors</title>
-        <meta
-          name="description"
-          content="MSK Editors offers professional SEO services in Austin, Texas. Improve your search engine rankings, attract local customers, and grow your business with our expert SEO strategies."
-        />
+        <title>SEO Services | Rank Higher on Google | MSK Editors</title>
+        <meta name="description" content="Professional SEO services that grow your Google rankings, organic traffic and leads. MSK Editors handles technical SEO, content and local SEO." />
+        <link rel="canonical" href="https://mskeditors.com/seo" />
+        <meta property="og:title" content="SEO Services | Rank Higher on Google | MSK Editors" />
+        <meta property="og:description" content="Professional SEO services that grow your Google rankings, organic traffic and leads. MSK Editors handles technical SEO, content and local SEO." />
+        <meta property="og:url" content="https://mskeditors.com/seo" />
         <meta
           name="keywords"
           content="SEO Austin, search engine optimization Austin, local SEO Texas, website SEO Austin, SEO services Austin"
         />
-        <link
-          rel="canonical"
-          href="https://www.mskeditors.com/seo-services-austin"
-        />
-        <meta
-          property="og:title"
-          content="SEO Services in Austin, Texas | MSK Editors"
-        />
-        <meta
-          property="og:description"
-          content="Professional SEO services in Austin, Texas to boost local visibility, organic traffic, and conversions."
-        />
         <meta property="og:type" content="website" />
-        <meta
-          property="og:url"
-          content="https://www.mskeditors.com/seo-services-austin"
-        />
         <meta
           property="og:image"
           content="https://res.cloudinary.com/doxjoisef/image/upload/f_auto,q_auto,w_1200/seo1_qxm4jp.jpg"
@@ -69,7 +54,7 @@ export default function Seo() {
         para="We optimize your business for local searches so customers can easily find you. From Google Business Profile optimization to local keywords and location-based pages, we help you dominate local search results."
         image="https://res.cloudinary.com/doxjoisef/image/upload/f_auto,q_auto,w_1000/seo4_mkjwjj.jpg"
       />
-      <Faq headingAs="h1" />
+      <Faq />
       <BookNowForm />
       <Footer />
     </>

@@ -18,7 +18,7 @@ export default function BrandsMarquee() {
                 src={logo.src}
                 width={logo.width}
                 height={logo.height}
-                alt={i < brandLogos.length ? "Client logo" : ""}
+                alt={i < brandLogos.length ? `${logo.name ?? "Client"} logo` : ""}
                 loading="lazy"
                 decoding="async"
               />

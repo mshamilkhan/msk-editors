@@ -44,6 +44,7 @@ img {
   color: #fff;
   background-color: var(--clrPrimaryBlue2);
 }
+.pricingHeader h1,
 .pricingHeader h2 {
   font-size: 2.7rem;
   margin-bottom: 0.5rem;
@@ -222,7 +223,8 @@ img {
   }
 }
 @media (max-width: 580px) {
-  .pricingHeader h2 {
+  .pricingHeader h1,
+.pricingHeader h2 {
     font-size: 2rem;
   }
   .pricingToggle span {

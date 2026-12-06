@@ -12,18 +12,12 @@ export default function WebDevelopmentTexas() {
   return (
     <>
       <Helmet>
-        <title>
-          Texas Web Development Company | Austin SEO Consultant & Web Design |
-          MSK Editors
-        </title>
-        <meta
-          name="description"
-          content="Looking for Texas web development services? Our Austin SEO consultant builds multilingual, industrial, and small business websites across Austin, San Antonio, Midland, and East Texas."
-        />
-        <link
-          rel="canonical"
-          href="https://mskeditors.com/web-development-web-design-in-texas"
-        />
+        <title>Texas Web Development & Web Design Company | MSK Editors</title>
+        <meta name="description" content="Texas web development and web design for small business, industrial and multilingual websites across Austin, San Antonio, Midland and East Texas." />
+        <link rel="canonical" href="https://mskeditors.com/web-development-web-design-in-texas" />
+        <meta property="og:title" content="Texas Web Development & Web Design Company | MSK Editors" />
+        <meta property="og:description" content="Texas web development and web design for small business, industrial and multilingual websites across Austin, San Antonio, Midland and East Texas." />
+        <meta property="og:url" content="https://mskeditors.com/web-development-web-design-in-texas" />
       </Helmet>
       <Navbar />
       <VideoHero
@@ -51,7 +45,7 @@ export default function WebDevelopmentTexas() {
         para="We provide localized web design solutions tailored for businesses across East Texas, Midland, and San Antonio. Our East Texas web design services focus on helping local businesses establish a strong digital presence, while our Midland Texas web design solutions support growing industries and service providers. For businesses in South Texas, our San Antonio Texas web design services deliver modern, user-friendly websites optimized for local searches. As a trusted website developer for small business owners, we understand budget constraints and growth goals. Our websites are designed to be easy to manage, SEO-friendly, and scalable as your business grows. By combining local market knowledge with proven design and development practices, we help Texas businesses compete effectively in their regions and attract more customers online."
         image="https://res.cloudinary.com/doxjoisef/image/upload/f_webp,q_auto,w_1000/weblast_qagqie.png"
       />
-      <Faq headingAs="h1" />
+      <Faq />
       <BookNowForm />
       <Footer />
     </>

@@ -12,13 +12,12 @@ export default function PaidAdsMarketing() {
   return (
     <>
       <Helmet>
-        <title>
-          Austin Google Ads Agency | Top Digital Marketing Agency in Texas
-        </title>
-        <meta
-          name="description"
-          content="Looking for an Austin Google Ads agency? We are a top digital marketing agency in Texas, serving Austin, Dallas, and businesses seeking high-performing ad campaigns."
-        />
+        <title>Paid Ads Marketing | Google & Meta Ads Agency | MSK Editors</title>
+        <meta name="description" content="Google and Meta ad campaigns built for leads and sales, not just clicks. MSK Editors plans, launches and optimizes paid ads for a strong return." />
+        <link rel="canonical" href="https://mskeditors.com/paid-ads-marketing" />
+        <meta property="og:title" content="Paid Ads Marketing | Google & Meta Ads Agency | MSK Editors" />
+        <meta property="og:description" content="Google and Meta ad campaigns built for leads and sales, not just clicks. MSK Editors plans, launches and optimizes paid ads for a strong return." />
+        <meta property="og:url" content="https://mskeditors.com/paid-ads-marketing" />
       </Helmet>
       <Navbar />
       <VideoHero
@@ -46,7 +45,7 @@ export default function PaidAdsMarketing() {
         para="We run performance-focused ads on Meta platforms that stop the scroll and drive action. From audience targeting to creatives and copy, each ad is optimized to increase reach, engagement, and conversions while keeping costs under control."
         image="https://res.cloudinary.com/doxjoisef/image/upload/f_auto,q_auto,w_1000/ads5_dynguz.jpg"
       />
-      <Faq headingAs="h1" />
+      <Faq />
       <BookNowForm />
       <Footer />
     </>

@@ -12,34 +12,17 @@ export default function GoogleBusinessProfile() {
   return (
     <>
       <Helmet>
-        <title>
-          Google Business Profile Optimization in Austin, Texas | MSK Editors
-        </title>
-        <meta
-          name="description"
-          content="MSK Editors provides professional Google Business Profile Optimization services in Austin, Texas. Boost your local visibility, map rankings, and customer engagement with our expert GBPO strategies."
-        />
+        <title>Google Business Profile Optimization | MSK Editors</title>
+        <meta name="description" content="Rank higher on Google Maps and get more calls. MSK Editors optimizes your Google Business Profile to boost local visibility and customer engagement." />
+        <link rel="canonical" href="https://mskeditors.com/google-business-profile-optimization" />
+        <meta property="og:title" content="Google Business Profile Optimization | MSK Editors" />
+        <meta property="og:description" content="Rank higher on Google Maps and get more calls. MSK Editors optimizes your Google Business Profile to boost local visibility and customer engagement." />
+        <meta property="og:url" content="https://mskeditors.com/google-business-profile-optimization" />
         <meta
           name="keywords"
           content="Google Business Profile Austin, Google Business Optimization Texas, local SEO Austin, Google Maps SEO Austin, GBPO services Austin"
         />
-        <link
-          rel="canonical"
-          href="https://mskeditors.com/google-business-profile-austin"
-        />
-        <meta
-          property="og:title"
-          content="Google Business Profile Optimization in Austin, Texas | MSK Editors"
-        />
-        <meta
-          property="og:description"
-          content="Boost local visibility and customer engagement in Austin, Texas with our Google Business Profile Optimization (GBPO) services."
-        />
         <meta property="og:type" content="website" />
-        <meta
-          property="og:url"
-          content="https://www.mskeditors.com/google-business-profile-austin"
-        />
         <meta
           property="og:image"
           content="https://res.cloudinary.com/doxjoisef/image/upload/f_auto,q_auto,w_1200/gbp1_ag0i7i.jpg"
@@ -72,7 +55,7 @@ export default function GoogleBusinessProfile() {
         para="An active profile ranks better. We keep your profile fresh with regular posts, updates, images, and insights that signal relevance to Google. Everything is tracked and optimized to increase visibility, clicks, calls, and real customer actions."
         image="https://res.cloudinary.com/doxjoisef/image/upload/f_auto,q_auto,w_1000/gbp4_pyrykc.jpg"
       />
-      <Faq headingAs="h1" />
+      <Faq />
       <BookNowForm />
       <Footer />
     </>

@@ -12,32 +12,17 @@ export default function ContentWriting() {
   return (
     <>
       <Helmet>
-        <title>Content Writing Services in Austin, Texas | MSK Editors</title>
-        <meta
-          name="description"
-          content="Professional content writing services in Austin, Texas. MSK Editors provides SEO-optimized, engaging, and conversion-focused content for websites, blogs, and social media to help businesses attract and convert local customers."
-        />
+        <title>Content Writing Services | MSK Editors</title>
+        <meta name="description" content="SEO-optimized content writing for websites, blogs and social media. MSK Editors writes engaging, conversion-focused content that brings in customers." />
+        <link rel="canonical" href="https://mskeditors.com/contentwriting" />
+        <meta property="og:title" content="Content Writing Services | MSK Editors" />
+        <meta property="og:description" content="SEO-optimized content writing for websites, blogs and social media. MSK Editors writes engaging, conversion-focused content that brings in customers." />
+        <meta property="og:url" content="https://mskeditors.com/contentwriting" />
         <meta
           name="keywords"
           content="Austin content writing, SEO content Austin, professional copywriting Texas, content marketing Austin, website content writing"
         />
-        <link
-          rel="canonical"
-          href="https://www.mskeditors.com/content-writing"
-        />
-        <meta
-          property="og:title"
-          content="Content Writing Services in Austin, Texas | MSK Editors"
-        />
-        <meta
-          property="og:description"
-          content="Engaging, SEO-optimized, and conversion-focused content writing services in Austin, Texas."
-        />
         <meta property="og:type" content="website" />
-        <meta
-          property="og:url"
-          content="https://www.mskeditors.com/content-writing"
-        />
         <meta
           property="og:image"
           content="https://res.cloudinary.com/doxjoisef/image/upload/f_auto,q_auto,w_1200/con1_wtiphw.jpg"
@@ -69,7 +54,7 @@ export default function ContentWriting() {
         para="We ensure your content sounds professional, trustworthy, and consistent across all platforms. From website pages to blogs and social content, we maintain a strong brand voice that builds trust and credibility."
         image="https://res.cloudinary.com/doxjoisef/image/upload/f_auto,q_auto,w_1000/con2_gtf053.jpg"
       />
-      <Faq headingAs="h1" />
+      <Faq />
       <BookNowForm />
       <Footer />
     </>

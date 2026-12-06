@@ -12,13 +12,12 @@ export default function WhiteLabelMarketing() {
   return (
     <>
       <Helmet>
-        <title>
-          White Label Digital Marketing Services for Agencies | MSK Editors
-        </title>
-        <meta
-          name="description"
-          content="Discover the best white label digital marketing services for agencies. Get white label social media, content marketing, and a complete marketing platform."
-        />
+        <title>White Label Digital Marketing for Agencies | MSK Editors</title>
+        <meta name="description" content="Discover the best white label digital marketing services for agencies. Get white label social media, content marketing, and a complete marketing platform." />
+        <link rel="canonical" href="https://mskeditors.com/white-label-marketing" />
+        <meta property="og:title" content="White Label Digital Marketing for Agencies | MSK Editors" />
+        <meta property="og:description" content="Discover the best white label digital marketing services for agencies. Get white label social media, content marketing, and a complete marketing platform." />
+        <meta property="og:url" content="https://mskeditors.com/white-label-marketing" />
       </Helmet>
       <Navbar />
       <VideoHero
@@ -46,7 +45,7 @@ export default function WhiteLabelMarketing() {
         para="Comprehensive white label digital marketing services provide agencies with a complete solution to meet all client marketing needs. From white label social media marketing to content marketing white label solutions, agencies can offer a full suite of services under their own brand. Our services cover strategy, execution, reporting, and optimization, ensuring every campaign delivers measurable results. By outsourcing to a white label partner, agencies can scale quickly, maintain quality, and focus on client relationships and growth strategy. This approach allows agencies to take on more clients without increasing overhead, staff, or workload. We customize campaigns based on client goals, target audiences, and industry trends to ensure maximum impact. Using a white label digital marketing platform, agencies can monitor performance, automate reporting, and deliver consistent value to clients. With a comprehensive approach, agencies can build long-term partnerships, enhance their reputation, and generate higher revenue streams, all while presenting a seamless, professional front to clients. Partnering with white label digital marketing services empowers agencies to compete with larger firms without the complexity and cost."
         image="https://res.cloudinary.com/doxjoisef/image/upload/f_auto,q_auto,w_1000/pexels-fauxels-3184345_nvdiv9.jpg"
       />
-      <Faq headingAs="h1" />
+      <Faq />
       <BookNowForm />
       <Footer />
     </>

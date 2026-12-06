@@ -12,20 +12,15 @@ export default function BusinessAutomation() {
   return (
     <>
       <Helmet>
-        <title>
-          Business Process Automation Austin | AI Agent Automation for Business
-        </title>
-        <meta
-          name="description"
-          content="Leading business process automation in Austin. We build AI agent automation for business to streamline operations, reduce costs, and scale faster across Texas."
-        />
+        <title>Business Automation & AI Agents | MSK Editors</title>
+        <meta name="description" content="Automate repetitive work with AI agents and business process automation. MSK Editors helps teams cut costs, save time and scale faster." />
+        <link rel="canonical" href="https://mskeditors.com/business-automation-ai-agents" />
+        <meta property="og:title" content="Business Automation & AI Agents | MSK Editors" />
+        <meta property="og:description" content="Automate repetitive work with AI agents and business process automation. MSK Editors helps teams cut costs, save time and scale faster." />
+        <meta property="og:url" content="https://mskeditors.com/business-automation-ai-agents" />
         <meta
           name="keywords"
           content="business process automation Austin, AI agent automation for business Austin, Austin AI automation company, intelligent automation Austin, workflow automation Austin, AI business solutions Texas"
-        />
-        <link
-          rel="canonical"
-          href="https://mskeditors.com/business-process-automation-austin-ai-agents"
         />
       </Helmet>
       <Navbar />
@@ -56,7 +51,7 @@ export default function BusinessAutomation() {
         para="We implement AI agents that handle customer queries, scheduling, follow-ups, and more. These intelligent systems provide instant responses, improve customer experience, and keep your business running efficiently even outside working hours."
         image="https://res.cloudinary.com/doxjoisef/image/upload/f_auto,q_auto,w_1000/ai4_elvtlf.jpg"
       />
-      <Faq headingAs="h1" />
+      <Faq />
       <BookNowForm />
       <Footer />
     </>

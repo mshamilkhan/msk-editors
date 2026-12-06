@@ -22,7 +22,8 @@ const fields = [
   },
 ];
 
-const BookNowForm = () => {
+/** titleAs: "h1" on the /booknow page (its main heading), "h2" everywhere else. */
+const BookNowForm = ({ titleAs: Title = "h2" }) => {
   const [formData, setFormData] = useState(initialForm);
   const [isSending, setIsSending] = useState(false);
   const sectionRef = useRef(null);
@@ -157,10 +158,10 @@ const BookNowForm = () => {
     <section className={styles.bookingSection} ref={sectionRef}>
       <div className={styles.contentGrid}>
         <div className={styles.titleContainer}>
-          <h2 className={styles.bookingTitle} ref={titleRef}>
+          <Title className={styles.bookingTitle} ref={titleRef}>
             <span className={styles.bookingTitleBook}>BOOK</span>
             <span className={styles.bookingTitleNow}>NOW</span>
-          </h2>
+          </Title>
         </div>
 
         <div className={styles.bookingFormCard} ref={cardRef}>

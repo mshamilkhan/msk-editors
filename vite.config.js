@@ -26,6 +26,9 @@ function preloadFonts() {
 
 export default defineConfig({
   plugins: [react(), preloadFonts()],
+  // Build-time page rendering (scripts/prerender.js) bundles GSAP instead of loading
+  // its Node version, which doesn't have the same exports.
+  ssr: { noExternal: ["gsap"] },
   build: {
     // Keep all CSS in one file. Some component stylesheets contain site-wide rules
     // (body, img, h2, *), so splitting CSS per page would change how pages look.

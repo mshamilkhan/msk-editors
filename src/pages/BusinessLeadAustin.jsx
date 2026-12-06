@@ -12,20 +12,15 @@ export default function BusinessLeadAustin() {
   return (
     <>
       <Helmet>
-        <title>
-          Business Lead Generation Austin TX | High-Quality Business Leads
-        </title>
-        <meta
-          name="description"
-          content="Get high-quality business lead generation in Austin, Texas. We help businesses attract real customers, increase conversions, and scale with performance-driven lead systems."
-        />
+        <title>Business Lead Generation Austin TX | MSK Editors</title>
+        <meta name="description" content="Business lead generation in Austin, Texas. MSK Editors helps businesses attract real customers and scale with performance-driven lead systems." />
+        <link rel="canonical" href="https://mskeditors.com/business-lead-generation-austin-texas" />
+        <meta property="og:title" content="Business Lead Generation Austin TX | MSK Editors" />
+        <meta property="og:description" content="Business lead generation in Austin, Texas. MSK Editors helps businesses attract real customers and scale with performance-driven lead systems." />
+        <meta property="og:url" content="https://mskeditors.com/business-lead-generation-austin-texas" />
         <meta
           name="keywords"
           content="business lead generation Austin, Austin business leads, lead generation Texas, B2B leads Austin, sales leads Austin TX, high quality business leads Texas, local lead generation Austin"
-        />
-        <link
-          rel="canonical"
-          href="https://mskeditors.com/business-lead-generation-austin-texas"
         />
       </Helmet>
       <Navbar />
@@ -64,7 +59,7 @@ export default function BusinessLeadAustin() {
         head2="Business Leads"
         para="Our mission is to deliver high-quality business leads in Austin and across Texas that are sales-ready and conversion-focused. We build lead nurturing workflows, automated response systems, and CRM pipelines that ensure every inquiry receives timely follow-up and engagement. By combining automation, smart segmentation, and performance analytics, we help businesses improve response time, increase deal closure rates, and maximize customer lifetime value. Our goal is not just to generate leads, but to generate profitable, repeatable, and scalable revenue opportunities."
       />
-      <Faq headingAs="h1" />
+      <Faq />
       <BookNowForm />
       <Footer />
     </>

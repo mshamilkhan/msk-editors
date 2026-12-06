@@ -12,34 +12,17 @@ export default function SocialMediaDesign() {
   return (
     <>
       <Helmet>
-        <title>
-          Social Media Design Services in Austin, Texas | MSK Editors
-        </title>
-        <meta
-          name="description"
-          content="MSK Editors provides professional social media design services in Austin, Texas. Boost engagement, visibility, and conversions with premium, attention-grabbing visuals for your brand."
-        />
+        <title>Social Media Design Services | MSK Editors</title>
+        <meta name="description" content="Scroll-stopping social media designs for your brand. MSK Editors creates posts, carousels and ad creatives that boost engagement and conversions." />
+        <link rel="canonical" href="https://mskeditors.com/socialmediadesign" />
+        <meta property="og:title" content="Social Media Design Services | MSK Editors" />
+        <meta property="og:description" content="Scroll-stopping social media designs for your brand. MSK Editors creates posts, carousels and ad creatives that boost engagement and conversions." />
+        <meta property="og:url" content="https://mskeditors.com/socialmediadesign" />
         <meta
           name="keywords"
           content="social media design Austin, graphic design Austin, social media creatives Texas, social media graphics Austin, social media marketing Austin"
         />
-        <link
-          rel="canonical"
-          href="https://www.mskeditors.com/social-media-design-austin"
-        />
-        <meta
-          property="og:title"
-          content="Social Media Design Services in Austin, Texas | MSK Editors"
-        />
-        <meta
-          property="og:description"
-          content="MSK Editors creates professional social media designs in Austin, Texas that drive engagement, attract followers, and boost conversions."
-        />
         <meta property="og:type" content="website" />
-        <meta
-          property="og:url"
-          content="https://www.mskeditors.com/social-media-design-austin"
-        />
         <meta
           property="og:image"
           content="https://res.cloudinary.com/doxjoisef/image/upload/f_webp,q_auto,w_800/ps2_e6w5qy.png"
@@ -71,7 +54,7 @@ export default function SocialMediaDesign() {
         para="We create impactful social media designs that help businesses grow. From attention-grabbing posts to brand-consistent visuals, every design is crafted to increase engagement, attract followers, and drive real results. Our goal is to turn your social media into a powerful tool that not only looks professional but also boosts leads and sales."
         image="https://res.cloudinary.com/doxjoisef/image/upload/f_webp,q_auto,w_800/ps3_ftihgb.png"
       />
-      <Faq headingAs="h1" />
+      <Faq />
       <BookNowForm />
       <Footer />
     </>

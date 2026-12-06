@@ -13,31 +13,16 @@ export default function SeoAustin() {
     <>
       <Helmet>
         <title>SEO Services in Austin, Texas | MSK Editors</title>
-        <meta
-          name="description"
-          content="MSK Editors offers professional SEO services in Austin, Texas. Improve your search engine rankings, attract local customers, and grow your business with our expert SEO strategies."
-        />
+        <meta name="description" content="Professional SEO services in Austin, Texas. Improve your Google rankings, attract local customers and grow your business with MSK Editors." />
+        <link rel="canonical" href="https://mskeditors.com/seo-services-austin" />
+        <meta property="og:title" content="SEO Services in Austin, Texas | MSK Editors" />
+        <meta property="og:description" content="Professional SEO services in Austin, Texas. Improve your Google rankings, attract local customers and grow your business with MSK Editors." />
+        <meta property="og:url" content="https://mskeditors.com/seo-services-austin" />
         <meta
           name="keywords"
           content="SEO Austin, search engine optimization Austin, local SEO Texas, website SEO Austin, SEO services Austin"
         />
-        <link
-          rel="canonical"
-          href="https://www.mskeditors.com/seo-services-austin"
-        />
-        <meta
-          property="og:title"
-          content="SEO Services in Austin, Texas | MSK Editors"
-        />
-        <meta
-          property="og:description"
-          content="Professional SEO services in Austin, Texas to boost local visibility, organic traffic, and conversions."
-        />
         <meta property="og:type" content="website" />
-        <meta
-          property="og:url"
-          content="https://www.mskeditors.com/seo-services-austin"
-        />
         <meta
           property="og:image"
           content="https://res.cloudinary.com/doxjoisef/image/upload/f_auto,q_auto,w_1200/seo1_qxm4jp.jpg"
@@ -77,7 +62,7 @@ export default function SeoAustin() {
         We also optimize for mobile search, user experience, and accessibility, ensuring that your website not only ranks higher but also converts visitors into loyal customers. With our comprehensive SEO approach, your Austin business gains authority, trust, and sustainable growth online.`}
         image=""
       />
-      <Faq headingAs="h1" />
+      <Faq />
       <BookNowForm />
       <Footer />
     </>

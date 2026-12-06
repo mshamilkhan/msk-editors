@@ -12,34 +12,17 @@ export default function SocialMediaIncome() {
   return (
     <>
       <Helmet>
-        <title>
-          Social Media Income Generator in Austin, Texas | MSK Editors
-        </title>
-        <meta
-          name="description"
-          content="MSK Editors helps businesses and creators in Austin, Texas monetize social media. From content strategy to paid partnerships, we turn your social platforms into a consistent income stream."
-        />
+        <title>Social Media Income Generator | MSK Editors</title>
+        <meta name="description" content="Turn your social media into a steady income stream. MSK Editors helps businesses and creators monetize with content strategy and paid partnerships." />
+        <link rel="canonical" href="https://mskeditors.com/social-media-income" />
+        <meta property="og:title" content="Social Media Income Generator | MSK Editors" />
+        <meta property="og:description" content="Turn your social media into a steady income stream. MSK Editors helps businesses and creators monetize with content strategy and paid partnerships." />
+        <meta property="og:url" content="https://mskeditors.com/social-media-income" />
         <meta
           name="keywords"
           content="social media income Austin, monetize social media Texas, social media strategy Austin, paid partnerships Austin, social media growth Austin"
         />
-        <link
-          rel="canonical"
-          href="https://www.mskeditors.com/social-media-income-austin"
-        />
-        <meta
-          property="og:title"
-          content="Social Media Income Generator in Austin, Texas | MSK Editors"
-        />
-        <meta
-          property="og:description"
-          content="Generate income from your social media in Austin, Texas with MSK Editors. We optimize content, strategy, and partnerships for maximum revenue."
-        />
         <meta property="og:type" content="website" />
-        <meta
-          property="og:url"
-          content="https://www.mskeditors.com/social-media-income-austin"
-        />
         <meta
           property="og:image"
           content="https://res.cloudinary.com/doxjoisef/image/upload/f_auto,q_auto,w_1200/sm1_vmm98c.jpg"
@@ -71,7 +54,7 @@ export default function SocialMediaIncome() {
         para="Turning social media into income requires strategy and tracking. We monitor engagement, conversion rates, and ROI to refine campaigns, scale successful efforts, and ensure your platforms consistently generate revenue."
         image="https://res.cloudinary.com/doxjoisef/image/upload/f_auto,q_auto,w_1000/sm4_sutfwg.jpg"
       />
-      <Faq headingAs="h1" />
+      <Faq />
       <BookNowForm />
       <Footer />
     </>

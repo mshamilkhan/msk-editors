@@ -33,9 +33,13 @@ const SocialMediaIncomeAustin = lazy(() => import("./pages/SocialMediaIncomeAust
 const SocialMediaDesignAustin = lazy(() => import("./pages/SocialMediaDesignAustin"));
 const VideoReelsAustin = lazy(() => import("./pages/VideoReelsAustin"));
 
-function App() {
+/**
+ * All the pages. Used by the browser (App below) and by the build step that saves every
+ * page as ready-made HTML for Google (src/entry-server.jsx).
+ */
+export function AppRoutes() {
   return (
-    <BrowserRouter>
+    <>
       <ScrollToTop />
       {/* Plain dark screen for the split second while a page's code downloads */}
       <Suspense fallback={<div style={{ minHeight: "100vh", background: "#011921" }} />}>
@@ -75,6 +79,14 @@ function App() {
           <Route path="/video-reels-austin" element={<VideoReelsAustin />} />
         </Routes>
       </Suspense>
+    </>
+  );
+}
+
+function App() {
+  return (
+    <BrowserRouter>
+      <AppRoutes />
     </BrowserRouter>
   );
 }

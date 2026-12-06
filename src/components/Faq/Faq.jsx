@@ -30,7 +30,7 @@ const FaqItem = ({ item, index, activeIndex, toggleQuestion }) => {
 
 /**
  * FAQ accordion.
- * The home, booking and pricing pages use an <h2> title; service pages pass headingAs="h1".
+ * The title is an <h2>: each page keeps its single <h1> for the page topic.
  */
 const Faq = ({ headingAs: Heading = "h2" }) => {
   const [activeIndex, setActiveIndex] = useState(null);

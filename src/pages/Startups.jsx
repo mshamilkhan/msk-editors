@@ -75,7 +75,7 @@ export default function Startups({ location }) {
           title="Start this month, not next quarter"
           text="We plan in week 1 and launch right after. No onboarding fee, no long contract."
         />
-        {!location && <StartupCities />}
+        {/* {!location && <StartupCities />} */}
         <StartupFaq items={faqItems} />
         <StartupFinalCta ctaRef={ctaRef} />
       </main>

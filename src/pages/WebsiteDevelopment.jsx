@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet";
 import Navbar from "../components/Navbar/Navbar";
 import VideoHero from "../components/VideoHero/VideoHero";
 import LeftTextTemp from "../components/LeftTextTemp/LeftTextTemp";
@@ -10,6 +11,14 @@ import Footer from "../components/Footer/Footer";
 export default function WebsiteDevelopment() {
   return (
     <>
+      <Helmet>
+        <title>Custom Website Development Company | MSK Editors</title>
+        <meta name="description" content="Fast, SEO-ready custom websites built to turn visitors into customers. MSK Editors designs and develops business websites and landing pages." />
+        <link rel="canonical" href="https://mskeditors.com/websitedevelopment" />
+        <meta property="og:title" content="Custom Website Development Company | MSK Editors" />
+        <meta property="og:description" content="Fast, SEO-ready custom websites built to turn visitors into customers. MSK Editors designs and develops business websites and landing pages." />
+        <meta property="og:url" content="https://mskeditors.com/websitedevelopment" />
+      </Helmet>
       <Navbar />
       <VideoHero
         title="Custom Website Development Company"
@@ -36,7 +45,7 @@ export default function WebsiteDevelopment() {
         para="We don’t just create websites we build digital platforms that work as sales tools for your business. Each website is strategically structured to build trust, explain your services clearly, and convert visitors into customers. Our goal is to help your business grow online with a website that delivers measurable results."
         image="https://res.cloudinary.com/doxjoisef/image/upload/f_webp,q_auto,w_1000/weblast_qagqie.png"
       />
-      <Faq headingAs="h1" />
+      <Faq />
       <BookNowForm />
       <Footer />
     </>

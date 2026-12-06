@@ -13,31 +13,16 @@ export default function ContentWritingAustin() {
     <>
       <Helmet>
         <title>Content Writing Services in Austin, Texas | MSK Editors</title>
-        <meta
-          name="description"
-          content="Professional content writing services in Austin, Texas. MSK Editors provides SEO-optimized, engaging, and conversion-focused content for websites, blogs, and social media to help businesses attract and convert local customers."
-        />
+        <meta name="description" content="Content writing services in Austin, Texas. MSK Editors writes SEO-optimized, conversion-focused content for websites, blogs and social media." />
+        <link rel="canonical" href="https://mskeditors.com/content-writing-austin" />
+        <meta property="og:title" content="Content Writing Services in Austin, Texas | MSK Editors" />
+        <meta property="og:description" content="Content writing services in Austin, Texas. MSK Editors writes SEO-optimized, conversion-focused content for websites, blogs and social media." />
+        <meta property="og:url" content="https://mskeditors.com/content-writing-austin" />
         <meta
           name="keywords"
           content="Austin content writing, SEO content Austin, professional copywriting Texas, content marketing Austin, website content writing"
         />
-        <link
-          rel="canonical"
-          href="https://www.mskeditors.com/content-writing"
-        />
-        <meta
-          property="og:title"
-          content="Content Writing Services in Austin, Texas | MSK Editors"
-        />
-        <meta
-          property="og:description"
-          content="Engaging, SEO-optimized, and conversion-focused content writing services in Austin, Texas."
-        />
         <meta property="og:type" content="website" />
-        <meta
-          property="og:url"
-          content="https://www.mskeditors.com/content-writing"
-        />
         <meta
           property="og:image"
           content="https://res.cloudinary.com/doxjoisef/image/upload/f_auto,q_auto,w_1200/con1_wtiphw.jpg"
@@ -78,7 +63,7 @@ export default function ContentWritingAustin() {
         We also ensure all content is optimized for mobile users, fast loading times, and accessibility, which improves user experience and search engine rankings. Whether you run a tech startup, restaurant, or service-based business in Austin, our content positions your brand as a leader in your niche.`}
         image=""
       />
-      <Faq headingAs="h1" />
+      <Faq />
       <BookNowForm />
       <Footer />
     </>

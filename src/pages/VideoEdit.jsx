@@ -12,34 +12,17 @@ export default function VideoEdit() {
   return (
     <>
       <Helmet>
-        <title>
-          Video Editing & Reels Services in Austin, Texas | MSK Editors
-        </title>
-        <meta
-          name="description"
-          content="MSK Editors provides professional video editing and AI-powered reels services in Austin, Texas. Boost engagement, reach, and conversions with high-performing videos for social media and marketing."
-        />
+        <title>Video Editing & Reels Services | MSK Editors</title>
+        <meta name="description" content="Professional video editing and AI-powered reels for social media and marketing. MSK Editors creates high-performing videos that grow reach and sales." />
+        <link rel="canonical" href="https://mskeditors.com/videoedit" />
+        <meta property="og:title" content="Video Editing & Reels Services | MSK Editors" />
+        <meta property="og:description" content="Professional video editing and AI-powered reels for social media and marketing. MSK Editors creates high-performing videos that grow reach and sales." />
+        <meta property="og:url" content="https://mskeditors.com/videoedit" />
         <meta
           name="keywords"
           content="video editing Austin, social media reels Austin, AI video reels Austin, professional video edits Texas, social media content Austin"
         />
-        <link
-          rel="canonical"
-          href="https://www.mskeditors.com/video-reels-austin"
-        />
-        <meta
-          property="og:title"
-          content="Video Editing & Reels Services in Austin, Texas | MSK Editors"
-        />
-        <meta
-          property="og:description"
-          content="Professional video edits and AI-generated reels in Austin, Texas by MSK Editors. Maximize social media engagement and conversions."
-        />
         <meta property="og:type" content="website" />
-        <meta
-          property="og:url"
-          content="https://www.mskeditors.com/video-reels-austin"
-        />
         <meta
           property="og:image"
           content="https://res.cloudinary.com/doxjoisef/image/upload/f_webp,q_auto,w_800/gorillavideo_kgdbvg.png"
@@ -73,7 +56,7 @@ Our edits are result-driven, helping you increase watch time, followers, and cus
 Each reel is designed with a result-focused approach to boost visibility, engagement, and conversions at scale.`}
         image="https://res.cloudinary.com/doxjoisef/image/upload/f_webp,q_auto,w_800/reel_lkjwcy.png"
       />
-      <Faq headingAs="h1" />
+      <Faq />
       <BookNowForm />
       <Footer />
     </>

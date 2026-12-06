@@ -12,20 +12,15 @@ export default function BusinessAutomationAustin() {
   return (
     <>
       <Helmet>
-        <title>
-          Business Process Automation Austin | AI Agent Automation for Business
-        </title>
-        <meta
-          name="description"
-          content="Leading business process automation in Austin. We build AI agent automation for business to streamline operations, reduce costs, and scale faster across Texas."
-        />
+        <title>Business Process Automation Austin | AI Agents | MSK Editors</title>
+        <meta name="description" content="Business process automation in Austin. We build AI agent automation that streamlines operations, reduces costs and helps businesses across Texas scale." />
+        <link rel="canonical" href="https://mskeditors.com/business-process-automation-austin-ai-agents" />
+        <meta property="og:title" content="Business Process Automation Austin | AI Agents | MSK Editors" />
+        <meta property="og:description" content="Business process automation in Austin. We build AI agent automation that streamlines operations, reduces costs and helps businesses across Texas scale." />
+        <meta property="og:url" content="https://mskeditors.com/business-process-automation-austin-ai-agents" />
         <meta
           name="keywords"
           content="business process automation Austin, AI agent automation for business Austin, Austin AI automation company, intelligent automation Austin, workflow automation Austin, AI business solutions Texas"
-        />
-        <link
-          rel="canonical"
-          href="https://mskeditors.com/business-process-automation-austin-ai-agents"
         />
       </Helmet>
       <Navbar />
@@ -56,7 +51,7 @@ export default function BusinessAutomationAustin() {
         para="We develop AI agents for Austin businesses to handle customer inquiries, appointment scheduling, lead qualification, follow-ups, and internal process management. These intelligent AI agents provide instant responses, improve customer experience, and reduce response times across multiple channels including websites, WhatsApp, email, and CRM platforms. Our AI agent automation helps Austin companies deliver faster service, capture more leads, and operate efficiently even outside regular business hours. From customer support AI in Austin to internal workflow automation, our solutions are designed to enhance business performance, improve customer satisfaction, and create scalable systems that support long-term success."
         image="https://res.cloudinary.com/doxjoisef/image/upload/f_auto,q_auto,w_1000/ai4_elvtlf.jpg"
       />
-      <Faq headingAs="h1" />
+      <Faq />
       <BookNowForm />
       <Footer />
     </>

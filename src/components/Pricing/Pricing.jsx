@@ -28,7 +28,7 @@ const Pricing = () => {
               <Link to="/booknow">
                 <button className={styles.transparentBtn}>Enjoy Free</button>
               </Link>
-              <h2>Our Pricing</h2>
+              <h1>Our Pricing</h1>
               <p>Get started with exploring MSK Editors</p>
               <div className={styles.pricingToggle}>
                 <span>Pay monthly</span>

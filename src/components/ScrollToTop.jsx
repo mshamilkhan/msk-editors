@@ -1,4 +1,5 @@
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
+import { boot } from "../boot";
 import { useLocation } from "react-router-dom";
 
 /**
@@ -8,8 +9,10 @@ import { useLocation } from "react-router-dom";
  */
 export default function ScrollToTop() {
   const { pathname, hash } = useLocation();
+  const firstPath = useRef(pathname);
 
   useEffect(() => {
+    if (pathname !== firstPath.current) boot.prerendered = false; // moved to another page
     if (!hash) window.scrollTo(0, 0);
   }, [pathname, hash]);
 

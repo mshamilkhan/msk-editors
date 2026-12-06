@@ -25,7 +25,7 @@ export default function StartupTestimonials() {
             <blockquote className={styles.quote}>{t.quote}</blockquote>
             <figcaption className={styles.person}>
               {t.photo ? (
-                <img className={styles.photo} src={t.photo} alt="" width="48" height="48" loading="lazy" />
+                <img className={styles.photo} src={t.photo} alt={t.name} width="48" height="48" loading="lazy" />
               ) : (
                 <span className={styles.photo} aria-hidden="true">
                   {initials(t.name)}

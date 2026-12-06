@@ -25,7 +25,7 @@ export default function Landing() {
   return (
     <div className={styles.page} ref={pageRef}>
       <Helmet>
-        <title>MSK Editors | Marketing & Business Development Agency In Bermuda and Texas </title>
+        <title>MSK Editors | Marketing & Business Development Agency In Bermuda and Texas</title>
         <meta
           name="description"
           content="MSK Editors helps businesses become brands with social media design, video editing, website development, SEO, paid ads and AI automation"

@@ -12,13 +12,12 @@ export default function AustinGoogleAds() {
   return (
     <>
       <Helmet>
-        <title>
-          Austin Google Ads Agency | Top Digital Marketing Agency in Texas
-        </title>
-        <meta
-          name="description"
-          content="Looking for an Austin Google Ads agency? We help businesses run high-performing ad campaigns across Austin, Texas with expert strategy, optimization, and ROI-focused marketing."
-        />
+        <title>Austin Google Ads Agency | PPC Experts in Texas | MSK Editors</title>
+        <meta name="description" content="Looking for an Austin Google Ads agency? We run high-performing ad campaigns across Austin, Texas with expert strategy and ROI-focused optimization." />
+        <link rel="canonical" href="https://mskeditors.com/austin-google-ads-agency" />
+        <meta property="og:title" content="Austin Google Ads Agency | PPC Experts in Texas | MSK Editors" />
+        <meta property="og:description" content="Looking for an Austin Google Ads agency? We run high-performing ad campaigns across Austin, Texas with expert strategy and ROI-focused optimization." />
+        <meta property="og:url" content="https://mskeditors.com/austin-google-ads-agency" />
       </Helmet>
       <Navbar />
       <VideoHero
@@ -46,7 +45,7 @@ export default function AustinGoogleAds() {
         para="As a top digital marketing agency in Austin, we help businesses run high-performing paid advertising campaigns that drive traffic, leads, and sales. Our services support local Austin companies, startups, service providers, and eCommerce brands looking to grow faster with paid ads. We focus on high-intent keywords, conversion-optimized landing pages, remarketing campaigns, and data-driven performance tracking to ensure every campaign delivers results. We also work as a trusted website developer for small business owners who need advertising campaigns that convert and scale. By combining creative ad design, strategic targeting, and real-time optimization, we help Austin businesses build a strong digital presence and outperform competitors in their market."
         image="https://res.cloudinary.com/doxjoisef/image/upload/f_auto,q_auto,w_1000/ads5_dynguz.jpg"
       />
-      <Faq headingAs="h1" />
+      <Faq />
       <BookNowForm />
       <Footer />
     </>

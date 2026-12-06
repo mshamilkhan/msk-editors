@@ -12,34 +12,17 @@ export default function VideoReelsAustin() {
   return (
     <>
       <Helmet>
-        <title>
-          Video Editing & Reels Services in Austin, Texas | MSK Editors
-        </title>
-        <meta
-          name="description"
-          content="MSK Editors provides professional video editing and AI-powered reels services in Austin, Texas. Boost engagement, reach, and conversions with high-performing videos for social media and marketing."
-        />
+        <title>Video Editing & Reels Services in Austin, Texas | MSK Editors</title>
+        <meta name="description" content="Video editing and AI-powered reels in Austin, Texas. MSK Editors creates high-performing videos for social media and marketing that drive sales." />
+        <link rel="canonical" href="https://mskeditors.com/video-reels-austin" />
+        <meta property="og:title" content="Video Editing & Reels Services in Austin, Texas | MSK Editors" />
+        <meta property="og:description" content="Video editing and AI-powered reels in Austin, Texas. MSK Editors creates high-performing videos for social media and marketing that drive sales." />
+        <meta property="og:url" content="https://mskeditors.com/video-reels-austin" />
         <meta
           name="keywords"
           content="video editing Austin, social media reels Austin, AI video reels Austin, professional video edits Texas, social media content Austin"
         />
-        <link
-          rel="canonical"
-          href="https://www.mskeditors.com/video-reels-austin"
-        />
-        <meta
-          property="og:title"
-          content="Video Editing & Reels Services in Austin, Texas | MSK Editors"
-        />
-        <meta
-          property="og:description"
-          content="Professional video edits and AI-generated reels in Austin, Texas by MSK Editors. Maximize social media engagement and conversions."
-        />
         <meta property="og:type" content="website" />
-        <meta
-          property="og:url"
-          content="https://www.mskeditors.com/video-reels-austin"
-        />
         <meta
           property="og:image"
           content="https://res.cloudinary.com/doxjoisef/image/upload/f_webp,q_auto,w_800/gorillavideo_kgdbvg.png"
@@ -80,7 +63,7 @@ export default function VideoReelsAustin() {
         With consistent, high-quality video production, your social media channels become powerful marketing tools, increasing brand awareness, engagement, and conversions across platforms.`}
         image=""
       />
-      <Faq headingAs="h1" />
+      <Faq />
       <BookNowForm />
       <Footer />
     </>

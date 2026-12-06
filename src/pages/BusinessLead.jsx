@@ -12,20 +12,15 @@ export default function BusinessLead() {
   return (
     <>
       <Helmet>
-        <title>
-          Business Lead Generation Austin TX | High-Quality Business Leads
-        </title>
-        <meta
-          name="description"
-          content="Get high-quality business lead generation in Austin, Texas. We help businesses attract real customers, increase conversions, and scale with performance-driven lead systems."
-        />
+        <title>B2B Lead Generation Services | MSK Editors</title>
+        <meta name="description" content="High-quality business lead generation that fills your pipeline. MSK Editors builds targeted outreach and funnels that turn prospects into customers." />
+        <link rel="canonical" href="https://mskeditors.com/businesslead" />
+        <meta property="og:title" content="B2B Lead Generation Services | MSK Editors" />
+        <meta property="og:description" content="High-quality business lead generation that fills your pipeline. MSK Editors builds targeted outreach and funnels that turn prospects into customers." />
+        <meta property="og:url" content="https://mskeditors.com/businesslead" />
         <meta
           name="keywords"
           content="business lead generation Austin, Austin business leads, lead generation Texas, B2B leads Austin, sales leads Austin TX, high quality business leads Texas, local lead generation Austin"
-        />
-        <link
-          rel="canonical"
-          href="https://mskeditors.com/business-lead-generation-austin-texas"
         />
       </Helmet>
       <Navbar />
@@ -54,7 +49,7 @@ export default function BusinessLead() {
         para="We target the right audience using data-driven marketing, optimized content, and smart targeting. Every lead is filtered to match your business goals, helping you save time and close more deals with serious prospects."
         image="https://res.cloudinary.com/doxjoisef/image/upload/f_auto,q_auto,w_1000/bus4_frecen.jpg"
       />
-      <Faq headingAs="h1" />
+      <Faq />
       <BookNowForm />
       <Footer />
     </>

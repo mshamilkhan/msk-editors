@@ -110,22 +110,22 @@ export const clientCards = [
 // Client logos served from /public/img (resized WebP copies of l1.png … l16.png).
 // width/height are the real file sizes so the browser can reserve space before they load.
 export const brandLogos = [
-  { src: "/img/l1.webp", width: 343, height: 176 },
+  { name: "Ethics Auto", src: "/img/l1.webp", width: 343, height: 176 },
   { src: "/img/l2.webp", width: 176, height: 176 },
-  { src: "/img/l3.webp", width: 183, height: 176 },
-  { src: "/img/l4.webp", width: 314, height: 176 },
-  { src: "/img/l5.webp", width: 353, height: 176 },
-  { src: "/img/l6.webp", width: 239, height: 176 },
-  { src: "/img/l7.webp", width: 420, height: 176 },
-  { src: "/img/l8.webp", width: 210, height: 176 },
-  { src: "/img/l9.webp", width: 136, height: 176 },
-  { src: "/img/l10.webp", width: 136, height: 176 },
-  { src: "/img/l11.webp", width: 173, height: 176 },
+  { name: "Dry Platter", src: "/img/l3.webp", width: 183, height: 176 },
+  { name: "Ethics Wear", src: "/img/l4.webp", width: 314, height: 176 },
+  { name: "Optimate", src: "/img/l5.webp", width: 353, height: 176 },
+  { name: "Blossomin", src: "/img/l6.webp", width: 239, height: 176 },
+  { name: "Moordit Civil & Mining", src: "/img/l7.webp", width: 420, height: 176 },
+  { name: "Chalky's", src: "/img/l8.webp", width: 210, height: 176 },
+  { name: "Internal Freedom", src: "/img/l9.webp", width: 136, height: 176 },
+  { name: "Legacy Roof", src: "/img/l10.webp", width: 136, height: 176 },
+  { name: "Ethics Trade", src: "/img/l11.webp", width: 173, height: 176 },
   { src: "/img/l12.webp", width: 136, height: 176 },
   { src: "/img/l13.webp", width: 176, height: 176 },
-  { src: "/img/l14.webp", width: 297, height: 176 },
-  { src: "/img/l15.webp", width: 313, height: 176 },
-  { src: "/img/l16.webp", width: 176, height: 176 },
+  { name: "Sverd", src: "/img/l14.webp", width: 297, height: 176 },
+  { name: "Paramount Media", src: "/img/l15.webp", width: 313, height: 176 },
+  { name: "R8 International", src: "/img/l16.webp", width: 176, height: 176 },
 ];
 
 // Numbers are based on what the site itself shows; update them with your own figures any time.
