@@ -1,0 +1,38 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+.textmain {
+  min-height: 200vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 1rem;
+  font-family: Bebas Neue;
+  box-sizing: border-box;
+}
+@media (max-width: 500px) {
+  .textmain {
+    min-height: 120vh;
+  }
+}
+.heading {
+  font-family:
+    Bebas Neue,
+    sans-serif;
+  text-align: center;
+  line-height: 0.85;
+}
+.line {
+  display: block;
+  font-family: Bebas Neue;
+  font-size: clamp(2.2rem, 15vw, 15rem);
+  color: transparent;
+  -webkit-text-stroke: 0.2px #ffffff;
+  text-stroke: 0.2px #ffffff;
+  background-image: linear-gradient(90deg, #fff 0% 100%);
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: 0% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  will-change: background-size;
+}

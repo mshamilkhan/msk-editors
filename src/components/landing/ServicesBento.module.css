@@ -1,0 +1,96 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1.25rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  min-height: 24rem;
+  overflow: hidden;
+  text-decoration: none;
+  transition:
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+.card:hover {
+  border-color: rgba(0, 167, 231, 0.55);
+  transform: translateY(-4px);
+}
+
+.wide {
+  grid-column: span 4;
+}
+.narrow {
+  grid-column: span 2;
+}
+.third {
+  grid-column: span 2;
+}
+
+.text {
+  padding: 1.75rem 1.75rem 1rem;
+  text-align: center;
+}
+
+.title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 0.6rem;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-size: 2rem;
+  line-height: 1;
+  color: #fff;
+}
+
+.arrow {
+  width: 1.3rem;
+  height: 1.3rem;
+  color: #00a7e7;
+  transition: transform 0.3s ease;
+}
+.card:hover .arrow {
+  transform: translate(3px, -3px);
+}
+
+.desc {
+  max-width: 28rem;
+  margin: 0 auto;
+  font-family: Poppins, sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.media {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  min-height: 0;
+  padding: 0 1.5rem;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 15rem;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 14px 14px 0 0;
+  transition: transform 0.6s ease;
+}
+.card:hover .image {
+  transform: scale(1.04);
+}
+
+@media (max-width: 900px) {
+  .wide,
+  .narrow,
+  .third {
+    grid-column: span 6;
+  }
+}

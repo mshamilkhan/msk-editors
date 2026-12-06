@@ -1,0 +1,188 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap");
+.bookingSection {
+  min-height: 100vh;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family:
+    Bebas Neue,
+    sans-serif;
+}
+.contentGrid {
+  display: grid;
+  gap: 4rem;
+  width: 100%;
+  max-width: 72rem;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 768px) {
+  .contentGrid {
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+  }
+}
+.titleContainer {
+  display: flex;
+  margin-top: 2rem;
+  justify-content: center;
+  align-items: center;
+  font-family: Bebas Neue;
+  text-align: center;
+  min-height: 250px;
+}
+@media (min-width: 768px) {
+  .titleContainer {
+    justify-content: flex-start;
+    text-align: left;
+    min-height: 500px;
+  }
+}
+.bookingTitle {
+  font-size: clamp(11rem, 23vw, 15rem);
+  line-height: 0.8;
+  font-family: Bebas Neue;
+  font-weight: 900;
+  margin: 0;
+}
+.bookingTitleBook {
+  color: #00a7e7;
+  display: block;
+  font-family: Bebas Neue;
+}
+.bookingTitleNow {
+  font-size: clamp(11rem, 23vw, 17rem);
+  color: #fff;
+  display: block;
+  font-family: Bebas Neue;
+}
+.bookingFormCard {
+  background-color: #001f28;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px #00000080;
+  max-width: 600px;
+  font-family: Inter, sans-serif;
+}
+.bookingSection,
+.contentGrid,
+.bookingFormCard {
+  overflow: hidden;
+}
+.formField {
+  margin-bottom: 1.5rem;
+}
+.formLabel {
+  color: #fff;
+  font-family: sans-serif;
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.formInputWrapper {
+  background-color: #012831;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  color: #fff;
+  font-size: 1rem;
+}
+.formInput,
+.formTextarea {
+  font-family: sans-serif;
+  width: 100%;
+  background: none;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 1rem;
+  resize: vertical;
+}
+.formInput::placeholder,
+.formTextarea::placeholder {
+  color: #7d7d7d;
+}
+.formTextarea {
+  min-height: 80px;
+}
+.submitButton {
+  font-family: sans-serif;
+  width: 100%;
+  padding: 0.75rem 1.5rem;
+  background-color: #007aff;
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.submitButton:hover {
+  background-color: #00e7a7;
+}
+.formInputWrapper {
+  background-color: #002636;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  color: #fff;
+  font-size: 1rem;
+  border: 1px solid #2b2b2b;
+  transition: all 0.3s ease;
+}
+.submitButton {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+.submitButton:after {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(
+    circle,
+    rgba(30, 180, 255, 0.25),
+    transparent 70%
+  );
+  transform: scale(0);
+  opacity: 0;
+  transition:
+    transform 0.5s ease,
+    opacity 0.5s ease;
+}
+.submitButton:hover:after {
+  transform: scale(1);
+  opacity: 1;
+}
+.submitButton {
+  background-color: #268ddc;
+  color: #fff;
+  border: none;
+  padding: 0.85rem 1.6rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.successBadge {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%) scale(0);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #2db84b, #1b8f3a);
+  box-shadow: 0 6px 18px #2b844040;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  opacity: 0;
+}
+.successBadge svg path {
+  stroke: #fff;
+}

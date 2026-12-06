@@ -1,0 +1,9 @@
+/* MSK theme background: deep teal with a faint blue wash */
+.page {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 80rem 40rem at 50% -10%, rgba(0, 167, 231, 0.12), transparent 60%),
+    linear-gradient(180deg, #011921 0%, #00141b 55%, #011921 100%);
+  color: #fff;
+  overflow-x: hidden;
+}

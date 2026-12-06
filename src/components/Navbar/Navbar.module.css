@@ -1,0 +1,234 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+:root {
+  --red-700: #005d8f;
+  --red-600: #0085cd;
+  --red-500: #00e1ff;
+  --white: #ffffff;
+  --black: #000000;
+  --gray-800: #2d3748;
+}
+* {
+  font-family: Poppins, sans-serif;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.navbar {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 15px -3px #0003;
+  z-index: 99999;
+}
+.container {
+  max-width: 1280px;
+  margin: auto;
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 5rem;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+.logoImg {
+  height: 4rem;
+  width: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+.logoImg:hover {
+  transform: scale(1.05);
+}
+.desktopNav {
+  display: none;
+}
+.navLinks {
+  display: flex;
+  align-items: center;
+}
+.navLinksDesktop {
+  flex-direction: row;
+  font-family: poppins;
+  gap: 0.25rem;
+}
+.navLinksMobile {
+  flex-direction: column;
+  gap: 1rem;
+  font-family: poppins;
+  font-size: 1.25rem;
+  align-items: center;
+}
+.navLinkItem {
+  color: var(--white);
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  background: none;
+  font-family: poppins;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  display: flex;
+  align-items: center;
+  transition: color 0.3s ease;
+}
+.navLinkItem:hover {
+  color: var(--red-500);
+  cursor: pointer;
+}
+.servicesContainer {
+  position: relative;
+  font-family: poppins;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.chevron {
+  width: 1rem;
+  height: 1rem;
+  margin-left: 0.25rem;
+}
+.chevronWrapper {
+  display: flex;
+  transition: transform 0.3s ease;
+}
+.chevronOpen {
+  transform: rotate(180deg);
+}
+.servicesDropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 0.5rem;
+  width: 16rem;
+  background-color: var(--black);
+  border-top: 2px solid var(--red-600);
+  border-radius: 0 0 0.5rem 0.5rem;
+  box-shadow: 0 10px 15px -3px #0000001a;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease,
+    visibility 0.3s;
+}
+.servicesContainer:hover .servicesDropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.servicesDropdownMobileActive {
+  position: static;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: translateY(0) !important;
+  margin-top: 0.5rem;
+  background-color: var(--black);
+  border: none;
+  box-shadow: none;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.dropdownLink {
+  display: block;
+  font-family: poppins;
+  padding: 0.75rem 1rem;
+  color: var(--white);
+  text-decoration: none;
+  width: 100%;
+  text-align: center;
+  transition: background-color 0.3s ease;
+}
+.dropdownLink:hover {
+  background-color: var(--gray-800);
+  cursor: pointer;
+}
+.bookNowButton {
+  margin-left: 1rem;
+  padding: 0.625rem 1.25rem;
+  font-family: poppins;
+  background-color: var(--red-600);
+  color: var(--white);
+  font-weight: 600;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  box-shadow: 0 4px 6px -1px #0000001a;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+.bookNowButton:hover {
+  background-color: var(--red-700);
+  transform: scale(1.05);
+  box-shadow: 0 10px 15px -3px #00c3ff4d;
+}
+.bookNowMobile {
+  margin-top: 1.5rem;
+}
+.mobileMenuButtonContainer {
+  display: flex;
+  align-items: center;
+}
+.mobileMenuButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+  border-radius: 0.375rem;
+  color: var(--white);
+  background: none;
+  font-family: poppins;
+  border: none;
+  cursor: pointer;
+  z-index: 60;
+}
+.hamburgerLine {
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease;
+}
+.mobileMenu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: var(--black);
+  z-index: 55;
+  padding-top: 5rem;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.5s ease,
+    visibility 0.5s;
+}
+.mobileMenuActive {
+  opacity: 1;
+  visibility: visible;
+}
+.mobileMenuContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 80%;
+}
+@media (min-width: 768px) {
+  .desktopNav {
+    display: flex;
+    align-items: center;
+  }
+  .mobileMenuButtonContainer,
+  .mobileMenu {
+    display: none;
+  }
+}

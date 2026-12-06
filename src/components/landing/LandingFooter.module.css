@@ -1,0 +1,99 @@
+.footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  background: #001116;
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 3rem;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 4.5rem 1.5rem 3.5rem;
+  box-sizing: border-box;
+}
+
+.logo {
+  width: 11rem;
+  height: auto;
+  object-fit: contain;
+}
+
+.tagline {
+  max-width: 22rem;
+  margin: 1rem 0 1.5rem;
+  font-family: Poppins, sans-serif;
+  font-size: 0.85rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.contact li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: Poppins, sans-serif;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.75);
+}
+.contact svg {
+  width: 1rem;
+  height: 1rem;
+  color: #00a7e7;
+}
+.contact a {
+  color: inherit;
+  text-decoration: none;
+}
+.contact a:hover {
+  color: #00a7e7;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+.column h4 {
+  margin: 0 0 0.4rem;
+  font-family: Poppins, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #fff;
+}
+.column a {
+  font-family: Poppins, sans-serif;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.55);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.column a:hover {
+  color: #00a7e7;
+}
+
+.bottom {
+  padding: 1.4rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  text-align: center;
+  font-family: Poppins, sans-serif;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+@media (max-width: 800px) {
+  .inner {
+    grid-template-columns: 1fr 1fr;
+  }
+  .brand {
+    grid-column: 1 / -1;
+  }
+}

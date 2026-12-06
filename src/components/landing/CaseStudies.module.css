@@ -1,0 +1,119 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  padding: 1.75rem;
+  min-height: 17rem;
+  box-sizing: border-box;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.monogram {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #00a7e7, #005d8f);
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.4rem;
+  color: #fff;
+}
+
+.name {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.location {
+  margin: 0.15rem 0 0;
+  font-family: Poppins, sans-serif;
+  font-size: 0.8rem;
+  color: #00a7e7;
+}
+
+.text {
+  flex: 1;
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.tags li {
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(0, 167, 231, 0.12);
+  font-family: Poppins, sans-serif;
+  font-size: 0.75rem;
+  color: #7fd8ff;
+}
+
+.next {
+  justify-content: center;
+  border-radius: 22px;
+  border: 1px dashed rgba(0, 167, 231, 0.5);
+  background: radial-gradient(circle at top right, rgba(0, 167, 231, 0.25), transparent 60%);
+  text-decoration: none;
+  transition: border-color 0.3s ease;
+}
+.next:hover {
+  border-color: #00a7e7;
+}
+.nextEyebrow {
+  font-family: Poppins, sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #00a7e7;
+}
+.nextTitle {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2.6rem;
+  line-height: 1;
+  color: #fff;
+}
+.nextArrow {
+  width: 1.75rem;
+  height: 1.75rem;
+  color: #fff;
+  transition: transform 0.3s ease;
+}
+.next:hover .nextArrow {
+  transform: translateX(6px);
+}
+
+@media (max-width: 1000px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 650px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

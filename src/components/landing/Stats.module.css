@@ -1,0 +1,39 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+
+.stat {
+  padding: 2.25rem 1.75rem;
+}
+
+.value {
+  display: flex;
+  align-items: baseline;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(4rem, 7vw, 6rem);
+  line-height: 1;
+  color: #fff;
+}
+
+.value span {
+  font-family: "Bebas Neue", sans-serif;
+}
+
+.suffix {
+  color: #00a7e7;
+}
+
+.label {
+  margin: 0.75rem 0 0;
+  font-family: Poppins, sans-serif;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

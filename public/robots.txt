@@ -1,0 +1,15 @@
+# Allow all search engines to crawl the site
+User-agent: *
+Allow: /
+
+# Specific paths you want to make sure are crawled
+Allow: /websitedevelopment
+Allow: /web-development-web-design-in-texas
+Allow: /seo
+Allow: /google-business-profile-optimization
+Allow: /socialmediadesign
+Allow: /paid-ads-marketing
+Allow: /contentwriting
+
+# Sitemaps are the most important part for Vite/React sites
+Sitemap: https://mskeditors.com/sitemap.xml

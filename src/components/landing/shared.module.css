@@ -1,0 +1,127 @@
+/* Shared look for every landing section (MSK theme) */
+.section {
+  position: relative;
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 6rem 1.5rem;
+  box-sizing: border-box;
+}
+
+.heading {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin-bottom: 3rem;
+}
+.center {
+  align-items: center;
+  text-align: center;
+}
+.split {
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+}
+.split .headingText {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.eyebrow {
+  font-family: Poppins, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #00a7e7;
+  margin: 0;
+}
+
+.title {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-size: clamp(3rem, 6.5vw, 5.5rem);
+  line-height: 0.95;
+  letter-spacing: 0.01em;
+  color: #fff;
+  margin: 0;
+}
+
+.subtitle {
+  font-family: Poppins, sans-serif;
+  font-size: clamp(0.95rem, 1.2vw, 1.05rem);
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.65);
+  max-width: 40rem;
+  margin: 0;
+}
+
+/* Pill buttons */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  min-width: 13rem;
+  padding: 0.9rem 1.2rem 0.9rem 1.8rem;
+  border-radius: 999px;
+  font-family: Poppins, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background-color 0.3s ease;
+  white-space: nowrap;
+}
+.pill svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  transition: transform 0.3s ease;
+}
+.pill:hover {
+  transform: translateY(-2px);
+}
+.pill:hover svg {
+  transform: translateX(4px);
+}
+.primary {
+  background: #00a7e7;
+  color: #fff;
+  box-shadow: 0 10px 30px -10px rgba(0, 167, 231, 0.7);
+}
+.primary:hover {
+  background: #0090c8;
+  box-shadow: 0 14px 40px -10px rgba(0, 200, 255, 0.8);
+}
+.ghost {
+  background: rgba(255, 255, 255, 0.04);
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.25);
+}
+.ghost:hover {
+  border-color: #00a7e7;
+}
+
+/* Card surface */
+.card {
+  background: linear-gradient(160deg, rgba(0, 167, 231, 0.08), rgba(255, 255, 255, 0.02) 45%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 22px;
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 4.5rem 1.25rem;
+  }
+  .split {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

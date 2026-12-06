@@ -1,0 +1,185 @@
+.wrap {
+  padding: 2rem 0 3rem;
+}
+
+.label {
+  margin: 0 0 2rem;
+  text-align: center;
+  font-family: Poppins, sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.viewport {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+
+.track {
+  display: flex;
+  align-items: stretch;
+  gap: 1.25rem;
+  width: max-content;
+  animation: scroll 70s linear infinite;
+}
+.viewport:hover .track {
+  animation-play-state: paused;
+}
+
+/* Card */
+.card {
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 auto;
+  width: 17rem;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #021f29;
+  transition:
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+.card:hover {
+  border-color: rgba(0, 167, 231, 0.55);
+  transform: translateY(-4px);
+}
+
+.media {
+  height: 11rem;
+  overflow: hidden;
+  background: #00141b;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.card:hover .image {
+  transform: scale(1.05);
+}
+
+/* Shown when a client has no photo */
+.logoStage {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  background:
+    radial-gradient(circle at 50% 40%, rgba(0, 167, 231, 0.3), transparent 65%),
+    linear-gradient(160deg, #03303f, #00141b);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.1rem 1.2rem 1.3rem;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 1rem;
+}
+
+.logo {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 10px;
+  background: #fff;
+  overflow: hidden;
+}
+.logoLarge {
+  width: 5.5rem;
+  height: 5.5rem;
+  border-radius: 20px;
+  box-shadow: 0 12px 40px -10px rgba(0, 167, 231, 0.6);
+}
+
+.logoImage {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.monogram {
+  background: linear-gradient(135deg, #00a7e7, #005d8f);
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.15rem;
+  color: #fff;
+}
+.logoLarge.monogram {
+  font-size: 2.4rem;
+}
+
+.names {
+  min-width: 0;
+}
+
+.name {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #fff;
+}
+
+.category {
+  margin: 0.15rem 0 0;
+  font-family: Poppins, sans-serif;
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* Result: always visible, never on top of the photo */
+.metric {
+  margin: 0;
+  padding-top: 0.9rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2.4rem;
+  line-height: 1;
+  color: #00a7e7;
+}
+
+.result {
+  margin: 0.35rem 0 0;
+  font-family: Poppins, sans-serif;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+@keyframes scroll {
+  to {
+    transform: translateX(calc(-50% - 0.625rem));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    animation: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .card {
+    width: 14.5rem;
+  }
+  .media {
+    height: 9rem;
+  }
+  .metric {
+    font-size: 2rem;
+  }
+}

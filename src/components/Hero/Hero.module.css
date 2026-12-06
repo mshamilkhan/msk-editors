@@ -1,0 +1,158 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Michroma&display=swap");
+:root {
+  --primary-color: #007ea7;
+  --secondary-color: #144251;
+  --effect-color: #01403a;
+  --heading-color: #00a8e8;
+  --input-color: #00304a;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+body {
+  background-color: #011921;
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    Segoe UI,
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    sans-serif;
+}
+.container {
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 clamp(1rem, 5vw, 2rem);
+}
+.hero_section {
+  min-height: 100vh;
+  width: 100%;
+  padding: 80px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.hero_content {
+  max-width: 1400px;
+  width: 100%;
+  font-family: Bebas Neue;
+  padding: 0 clamp(1rem, 5vw, 2rem);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+  min-height: calc(100vh - 80px);
+}
+.hero_text {
+  display: flex;
+  width: 100%;
+  font-family: Bebas Neue;
+  flex-wrap: wrap;
+  justify-content: center;
+  color: #fff;
+  text-align: left;
+}
+.hero_heading,
+.hero_heading_2,
+.hero_heading_3 {
+  font-size: clamp(2.5rem, 17vw, 12rem);
+  font-weight: 900;
+  line-height: 1;
+  font-family: Bebas Neue;
+  margin: 0;
+  color: #fff;
+  word-break: break-word;
+}
+.hero_heading_2 {
+  margin: 0.5rem 0;
+}
+.highlight_primary {
+  color: #00a7e7;
+  font-family: Bebas Neue;
+  font-size: clamp(3rem, 15vw, 5.5rem);
+}
+.highlight_secondary {
+  color: var(--secondary-color, #ff6b35);
+  text-decoration: line-through;
+  font-family: Bebas Neue;
+  text-decoration-thickness: 4px;
+}
+.hero_image {
+  width: 50%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.image {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-width: 100%;
+}
+.text_cont {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2rem;
+}
+#neonBrand {
+  transition: color 0.25s ease;
+}
+.hero_heading,
+.hero_heading_2,
+.hero_heading_3 {
+  transition: color 0.3s ease;
+}
+#neonBrand:hover,
+.hero_heading:hover,
+.hero_heading_2:hover {
+  cursor: pointer;
+}
+.btnbox {
+  width: 70%;
+  margin-top: 2rem;
+}
+.btnbox button {
+  width: 60%;
+  padding: 1rem 2rem;
+  background-color: #00a7e7;
+  color: #fff;
+  border: 1px solid #008cff;
+  font-family: sans-serif;
+  border-radius: 5px;
+  transition: 0.3s all ease-in-out;
+}
+.btnbox button:hover {
+  background-color: transparent;
+  cursor: pointer;
+  border: 1px solid white;
+}
+@media (max-width: 850px) {
+  .hero_text {
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  .text_cont {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 90%;
+  }
+  .hero_image {
+    width: 100%;
+  }
+}

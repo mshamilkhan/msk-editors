@@ -1,0 +1,60 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+body {
+  background-color: #011921;
+}
+.mainservicebox {
+  min-height: 100vh;
+  width: 100%;
+  font-family: Bebas Neue;
+  background-color: #011921;
+}
+.subservice {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: #011921;
+  position: relative;
+  overflow: hidden;
+}
+.subservice h1 {
+  position: absolute;
+  z-index: 1;
+  color: #e8e8e8;
+  font-family:
+    Bebas Neue,
+    sans-serif;
+  line-height: 80%;
+  font-size: clamp(5rem, 20vw, 25.5rem);
+}
+.subservice img {
+  position: relative;
+  z-index: 2;
+  margin-top: -5rem;
+  width: 50%;
+  height: auto;
+  background-color: transparent;
+}
+webdev {
+  font-size: clamp(4rem, 25vw, 25.5rem);
+}
+@media (max-width: 700px) {
+  .subservice {
+    position: relative;
+    flex-direction: column-reverse;
+  }
+  .subservice h1 {
+    position: relative;
+  }
+  .subservice img {
+    width: 100%;
+  }
+}
+.outline {
+  color: transparent;
+  -webkit-text-stroke: 3px #ffffff00;
+  position: absolute;
+  z-index: 5;
+}
